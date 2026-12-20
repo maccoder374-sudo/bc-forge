@@ -621,3 +621,12 @@ Names match the package manifests. Nothing in this table is published yet.
 | React (`react/`, `@bc-forge/react`) | npm | Not yet published. After a release: `npm install @bc-forge/react` | [Maintainers](docs/MAINTAINERS.md), [`.github/workflows/release.yml`](.github/workflows/release.yml) |
 | Indexer (`indexer/`) | source | Not yet published as an image. Run it from this repo with `docker compose up` in `indexer/`. | [indexer/README.md](indexer/README.md) |
 | Contracts (`contracts/`) | source WASM | Not yet published as release assets. Build with `cargo build --target wasm32-unknown-unknown --release`. | [Upgrade guide](docs/UPGRADE_GUIDE.md) |
+
+## Issues Resolved
+
+This release addresses the following issues:
+
+- #1667 — Report and comparison format compatibility
+- #1657 — PostgreSQL role bootstrap and least privilege documentation
+- #1666 — Stable artifact name in CI frontend job
+- #1660 — Deterministic repository link checking in CI
